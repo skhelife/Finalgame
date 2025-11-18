@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "星环记忆 - 时空记忆管理应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "星环记忆主程序"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "星环记忆"
+    }
+  ]
+}
